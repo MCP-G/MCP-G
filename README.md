@@ -1,37 +1,21 @@
-<h1 align="center">Hi, I'm Tim 👋</h1>
+# Michael Morgan
 
-<p align="center">
-  <em>I didn't go to MIT, but spell it backwards and you have TIM.</em><br>
-  I build the glue between business systems: integrations, serverless back ends,<br>
-  and the tooling that lets AI agents work safely with real data.
-</p>
+I build tools that connect AI to the systems a business actually runs on, with limits on what it can do there.
 
----
+An AI agent is only useful once it can see your orders, your accounts or your website. That's also when it can do damage. So most of my work is on the second half of the problem: read-only by default, a preview before anything changes, and a person who gets the final say.
 
-### 🛠️ What I work on
+## Open source
 
-- 🔌 **API integrations.** Getting orders, stock and accounts to flow between platforms that were never designed to talk to each other.
-- 🤖 **AI agent tooling.** MCP servers, guard-rails and permission models, so agents can get real work done and know when to hand over to a human.
-- ⚡ **Serverless at the edge.** Small, fast workers with webhooks, scheduled jobs and OAuth flows. No servers to babysit.
-- 🎮 **Side quests.** Game prototypes and generative audio, mostly when nobody's looking.
+| Project | What it does |
+|---|---|
+| [**Agent Orchestration Bridge**](https://github.com/MCP-G/agent-orchestration-bridge) | Label a GitHub issue and an AI coding worker does the job in a sandboxed, throwaway copy of your repo. It has a spending cap, an audit log and a kill switch. |
+| [**Commerce MCP**](https://github.com/MCP-G/commerce-mcp) | Ask Claude about your shop. Five servers for Xero, Shopify, WooCommerce, eBay and Amazon, 58 tools in all. Only three can change anything, and each shows you the change first. |
+| [**Brain UI**](https://github.com/MCP-G/brain-ui) | Your Obsidian vault as a dashboard: what you decided and why, what's waiting on you, and who you've gone quiet on. |
+| [**Apple Reminders MCP**](https://github.com/MCP-G/apple-reminders-mcp) | Lets Claude read your Apple Reminders, including the grouped lists AppleScript misses. It can't change a thing. |
+| [**WordPress skills for Claude**](https://github.com/MCP-G/claude-wordpress-skills) | Two skills for when a WordPress site is broken, or nobody can find it. |
 
-### 🧰 Tech I reach for
+I mostly write TypeScript and Python, and I like Cloudflare Workers for anything that has to stay up.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+## Say hello
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-555555?style=flat-square)
-
-### 🧭 How I like to work
-
-- Small pull requests, reviewed before they merge
-- "Tested" means there's output to prove it
-- No secrets in git, ever
-- Docs in plain English, written for the next person (usually future me)
-
-### 🔭 Currently
-
-Exploring how far AI agents can go with everyday business workflows, and where a person still needs to sign off.
-
----
-
-<p align="center"><sub>Thanks for stopping by. If something here is useful, open an issue on a public repo and say hello.</sub></p>
+I'm [**@michaelmorg on X (Twitter)**](https://x.com/michaelmorg). If you've found a bug or want a feature, open an issue on the project.
