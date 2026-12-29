@@ -1,4 +1,4 @@
-# Michael Morgan
+# Mike Morg
 
 I build tools that connect AI to the systems a business actually runs on, with limits on what it can do there.
 
