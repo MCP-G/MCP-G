@@ -10,8 +10,10 @@ An AI agent is only useful once it can see your orders, your accounts or your we
 |---|---|
 | [**Agent Orchestration Bridge**](https://github.com/MCP-G/agent-orchestration-bridge) | Label a GitHub issue and an AI coding worker does the job in a sandboxed, throwaway copy of your repo. It has a spending cap, an audit log and a kill switch. |
 | [**Commerce MCP**](https://github.com/MCP-G/commerce-mcp) | Ask Claude about your shop. Five servers for Xero, Shopify, WooCommerce, eBay and Amazon, 58 tools in all. Only three can change anything, and each shows you the change first. |
+| [**Payouts to Xero**](https://github.com/MCP-G/payouts-to-xero) | Turns Shopify, eBay and Amazon payouts into draft Xero invoices that match the deposit to the penny. Anything that doesn't add up goes to a person. It's early: not yet used on a real payout. |
 | [**Brain UI**](https://github.com/MCP-G/brain-ui) | Your Obsidian vault as a dashboard: what you decided and why, what's waiting on you, and who you've gone quiet on. |
 | [**Apple Reminders MCP**](https://github.com/MCP-G/apple-reminders-mcp) | Lets Claude read your Apple Reminders, including the grouped lists AppleScript misses. It can't change a thing. |
+| [**Mail merge for Claude**](https://github.com/MCP-G/claude-mail-merge) | Cleans your list, honours opt-outs and writes the merge. You read every word, and you press send. |
 | [**WordPress skills for Claude**](https://github.com/MCP-G/claude-wordpress-skills) | Two skills for when a WordPress site is broken, or nobody can find it. |
 
 ## Tech I reach for
