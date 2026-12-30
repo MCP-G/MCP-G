@@ -13,7 +13,7 @@ An AI agent is only useful once it can see your orders, your accounts or your we
 | [**Payouts to Xero**](https://github.com/MCP-G/payouts-to-xero) | Turns Shopify, eBay and Amazon payouts into draft Xero invoices that match the deposit to the penny. Anything that doesn't add up goes to a person. It's early: not yet used on a real payout. |
 | [**Brain UI**](https://github.com/MCP-G/brain-ui) | Your Obsidian vault as a dashboard: what you decided and why, what's waiting on you, and who you've gone quiet on. |
 | [**Apple Reminders MCP**](https://github.com/MCP-G/apple-reminders-mcp) | Lets Claude read your Apple Reminders, including the grouped lists AppleScript misses. It can't change a thing. |
-| [**Mail merge for Claude**](https://github.com/MCP-G/claude-mail-merge) | Cleans your list, honours opt-outs and writes the merge. You read every word, and only you can press send. |
+| [**Mail merge for Claude**](https://github.com/MCP-G/claude-mail-merge) | Cleans your list, honours opt-outs and writes the merge. You read every word, and you press send. |
 | [**WordPress skills for Claude**](https://github.com/MCP-G/claude-wordpress-skills) | Two skills for when a WordPress site is broken, or nobody can find it. |
 
 ## Tech I reach for
